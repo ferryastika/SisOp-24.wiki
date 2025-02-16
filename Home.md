@@ -1,5 +1,5 @@
 # SisOp-24
-Repository untuk mata kuliah Sistem Operasi D3 TI LA
+Repository untuk mata kuliah Sistem Operasi
 |No  | Topics |
 |----------|----------|
 | 1  | Introduction: Operating system Meaning, Supervisor & User mode, operating system operations & Functions, Types of OS: Single-processor system, multiprogramming, Multiprocessing, Multitasking, Parallel, Distributed, RTOS, etc. |
